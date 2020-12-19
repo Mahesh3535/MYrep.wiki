@@ -10,7 +10,7 @@ https://www.hackingarticles.in/red-teaming/
 https://securityaffairs.co/wordpress/49624/hacking/cyber-red-team-blue-team.html
 
 Blogs //
-
+https://www.esecurityplanet.com/
 https://www.splunk.com/en_us/blog/security.html
 https://blogs.blackberry.com/en
 https://securityweekly.com/blog/
