@@ -15,6 +15,8 @@ https://www.splunk.com/en_us/blog/security.html
 https://blogs.blackberry.com/en
 https://securityweekly.com/blog/
 https://objective-see.com/blog.html
+https://www.cybersecurity-insiders.com/
+
 
 https://www.stationx.net/important-stay-date-cyber-security/
 
