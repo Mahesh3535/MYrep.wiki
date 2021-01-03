@@ -14,3 +14,21 @@ Dont run any sample in lab, we use advance tool to disassemble and decompile sam
 PESTUDIO : tells us almost everything about malware 
 dnSpy:  decompiler mean reverse the complied program in to human readable format (we should familiar with high level programming languages like java, .net)
 Ghidra : IDApro is competitor with Ghidra, IDApro is paid software. is disassembler 
+
+
+**Stages of malware analysis :**
+
+Fully-automated analysis : Sandboxing, and automatic system      (ThratGrid,Coockko)
+
+static properties analysis : No need to infect any lab environment, identify indicators of compromise like hash,IPs,strings,API calls, Packers.
+Sysinternal tool: Strings tools ,if malware is not encrypted, we can see lot of data
+PE studio tool:
+interactive behaviour analysis :
+execute malware in isolated env and use the process mon ,fakeDNS ,http server, snapshot tools, pcap tools to analyse the behaviour of malware
+
+Manual code reversing :
+Disassembler : IDA pro
+Debugger : Ollydbg
+
+
+
