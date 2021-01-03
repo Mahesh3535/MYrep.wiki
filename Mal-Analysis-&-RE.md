@@ -5,7 +5,8 @@ Process explorer : is part of sysinternal tool, provides all running process in 
 Process hacker L bit more simplistic than process explorer.
 And another one is Autoruns : is also part of sysinternal.
 Process monitor : Advanced 
-Regshot : is allows us to take snap shot before and after any malware execution event and compare with each other to collect what changes happened. 
+Regshot : is allows us to take snap shot before and after any malware execution event and compare with each other to collect what changes happened. also
+CaptureBat tool
 Olydbg-debugger ?:  allows us to run specific program, monitors what operation what they do.
 Other OS snapshot tool
 
