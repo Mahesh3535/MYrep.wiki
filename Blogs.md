@@ -20,3 +20,4 @@ https://thehackernews.com/
 
 https://www.stationx.net/important-stay-date-cyber-security/
 
+https://www.bleepingcomputer.com/
