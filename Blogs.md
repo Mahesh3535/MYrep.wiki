@@ -21,3 +21,7 @@ https://thehackernews.com/
 https://www.stationx.net/important-stay-date-cyber-security/
 
 https://www.bleepingcomputer.com/
+
+
+https://www.fireeye.com/mandiant.html
+https://securelist.com/sunburst-backdoor-kazuar/99981/
