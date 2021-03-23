@@ -27,6 +27,7 @@ https://www.blacklistmaster.com/?attempt=1
 
 
 **Reputation check tools Domain/ URL:  **
+https://polyswarm.network/
 https://viewdns.info/
 https://maltiverse.com/search;query=deloitte.co;page=1
 https://mxtoolbox.com/
@@ -56,6 +57,7 @@ https://checkphish.ai/
 
 
 **Reputation check tools File/hash:  **  
+https://polyswarm.network/
 https://www.virustotal.com/gui/
 https://metadefender.opswat.com/?lang=en
 https://exchange.xforce.ibmcloud.com/url/gexperiments1.com
