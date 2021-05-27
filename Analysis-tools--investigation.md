@@ -7,6 +7,8 @@ https://urlscan.io/
 https://shell.cloud.google.com/?show=ide%2Cterminal
 http://filecheck.zscaler.com/?_ga=2.40502946.1221518830.1608305654-180548934.1608305654&_gl=1*18wipu2*_ga*MTgwNTQ4OTM0LjE2MDgzMDU2NTQ.*_ga_10SPJ4YJL9*MTYwODMwNTY1MS4xLjEuMTYwODMwNTcwMy44
 
+wayback machine :
+https://archive.org/web/
 
 **Reputation check tools IP:  **
 https://talosintelligence.com/
