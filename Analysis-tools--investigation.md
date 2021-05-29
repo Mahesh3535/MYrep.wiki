@@ -9,6 +9,7 @@ http://filecheck.zscaler.com/?_ga=2.40502946.1221518830.1608305654-180548934.160
 
 wayback machine :
 https://archive.org/web/
+https://www.shodan.io/
 
 **Reputation check tools IP:  **
 https://talosintelligence.com/
