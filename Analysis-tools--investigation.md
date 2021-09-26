@@ -64,3 +64,4 @@ https://polyswarm.network/
 https://www.virustotal.com/gui/
 https://metadefender.opswat.com/?lang=en
 https://exchange.xforce.ibmcloud.com/url/gexperiments1.com
+https://hash.cymru.com/
