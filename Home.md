@@ -5,3 +5,5 @@ https://secure-web.cisco.com/1F0RB2bU0VaGaXpRIwbZsLz_0lACWwI4WgQ8DjayNNYz7NsTAxI
 
 
 https://docs.microsoft.com/en-us/learn/certifications/security-operations-analyst/
+
+https://partner.microsoft.com/en-US/training/assets/collection/featured-training-for-exam-sc-200#/
